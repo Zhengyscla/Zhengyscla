@@ -1,4 +1,4 @@
-## Hi there 👋
+## 嗨！ 👋
 
 <!--
 **Zhengyscla/Zhengyscla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -15,5 +15,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-I am just a bystander.
-:)))))
+如果需要赞助我，可以使用爱发电：[https://afdian.com/a/classier661](https://afdian.com/a/classier661)
