@@ -1,5 +1,11 @@
 ## 嗨！ 👋
 
+近期专注于创造一些实用工具
+
+## 🛠 目前维护的最主要项目
+
+- [oxf-an00-ghostlock](https://github.com/Zhengyscla/oxf-an00-ghostlock) — OXF-AN00 的 GhostLock 实例
+
 <!--
 **Zhengyscla/Zhengyscla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
