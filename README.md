@@ -15,4 +15,12 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-如果需要赞助我，可以使用爱发电：[https://afdian.com/a/classier661](https://afdian.com/a/classier661)
+---
+
+## ❤️ 支持作者
+
+所有项目由个人业余维护。如果它帮到了你，欢迎通过爱发电支持我，用于覆盖开发成本：
+
+[![爱发电](https://img.shields.io/badge/爱发电-支持作者-946ce6?style=flat-square)](https://afdian.com/a/classier661)
+
+👉 https://afdian.com/a/classier661
